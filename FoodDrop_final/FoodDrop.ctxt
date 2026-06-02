@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=FoodDrop
+comment0.text=\r\n\ FoodDrop\ World\r\n
+comment1.params=
+comment1.target=FoodDrop()
+comment1.text=\r\n\ Constructor\r\n
+comment2.params=
+comment2.target=void\ prepare()
+comment2.text=\r\n\ Prepara\ el\ mundo\r\n
+comment3.params=
+comment3.target=void\ act()
+comment4.params=
+comment4.target=void\ crear_comida()
+comment5.params=valor
+comment5.target=void\ setHayComida(boolean)
+comment6.params=
+comment6.target=void\ sumarSaludable()
+comment7.params=
+comment7.target=void\ sumarChatarra()
+comment8.params=
+comment8.target=void\ revisarFinJuego()
+numComments=9
